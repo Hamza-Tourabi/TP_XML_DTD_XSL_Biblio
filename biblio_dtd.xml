@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bibliotheque SYSTEM "biblio.dtd">
+<?xml-stylesheet type="text/xsl" href="biblio_html.xsl"?>
+<bibliotheque>
+  <livre isbn="978-9954-0-0001-1" annee="2023"><titre>Introduction à XML</titre><auteurs><auteur id="a1"><nom>El Mansouri</nom><prenom>Salma</prenom></auteur></auteurs><editeur>Atlas Numérique</editeur><prix devise="MAD">180.00</prix></livre>
+  <livre isbn="978-9954-0-0002-8" annee="2024"><titre>XPath et XSLT en pratique</titre><auteurs><auteur id="a2"><nom>Alaoui</nom><prenom>Yassine</prenom></auteur><auteur id="a3"><nom>Benali</nom><prenom>Nora</prenom></auteur></auteurs><editeur>Tech Maroc</editeur><prix devise="MAD">245.50</prix></livre>
+</bibliotheque>

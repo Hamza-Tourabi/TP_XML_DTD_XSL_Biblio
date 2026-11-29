@@ -1,0 +1,9 @@
+bibliotheque
+└── livre [isbn, annee] +
+    ├── titre
+    ├── auteurs
+    │   └── auteur [id] +
+    │       ├── nom
+    │       └── prenom
+    ├── editeur
+    └── prix [devise]

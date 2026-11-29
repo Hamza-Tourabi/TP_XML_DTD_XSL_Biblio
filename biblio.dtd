@@ -1,0 +1,12 @@
+<!ELEMENT bibliotheque (livre+)>
+<!ELEMENT livre (titre,auteurs,editeur,prix)>
+<!ATTLIST livre isbn CDATA #REQUIRED annee CDATA #REQUIRED>
+<!ELEMENT titre (#PCDATA)>
+<!ELEMENT auteurs (auteur+)>
+<!ELEMENT auteur (nom,prenom)>
+<!ATTLIST auteur id ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT prenom (#PCDATA)>
+<!ELEMENT editeur (#PCDATA)>
+<!ELEMENT prix (#PCDATA)>
+<!ATTLIST prix devise (MAD|EUR|USD) "MAD">

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+ <xs:simpleType name="DeviseType"><xs:restriction base="xs:string"><xs:enumeration value="MAD"/><xs:enumeration value="EUR"/><xs:enumeration value="USD"/></xs:restriction></xs:simpleType>
+ <xs:simpleType name="IsbnType"><xs:restriction base="xs:string"><xs:pattern value="[0-9]{3}-[0-9]{4}-[0-9]-[0-9]{4}-[0-9]"/></xs:restriction></xs:simpleType>
+ <xs:element name="bibliotheque"><xs:complexType><xs:sequence><xs:element name="livre" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+  <xs:element name="titre" type="xs:string"/><xs:element name="auteurs"><xs:complexType><xs:sequence><xs:element name="auteur" maxOccurs="unbounded"><xs:complexType><xs:sequence><xs:element name="nom" type="xs:string"/><xs:element name="prenom" type="xs:string"/></xs:sequence><xs:attribute name="id" type="xs:ID" use="required"/></xs:complexType></xs:element></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="editeur" type="xs:string"/><xs:element name="prix"><xs:complexType><xs:simpleContent><xs:extension base="xs:decimal"><xs:attribute name="devise" type="DeviseType" default="MAD"/></xs:extension></xs:simpleContent></xs:complexType></xs:element>
+ </xs:sequence><xs:attribute name="isbn" type="IsbnType" use="required"/><xs:attribute name="annee" type="xs:gYear" use="required"/></xs:complexType></xs:element></xs:sequence></xs:complexType></xs:element>
+</xs:schema>
